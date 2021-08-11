@@ -13,10 +13,10 @@ other diagnostics such as the orientation of Finite-Time Lyapunov Vectors.
 
 First steps with the software
 =============================
-[To know on how to build the library from sources](https://bitbucket.org/cnes_aviso/lagrangian/wiki/Install)
+[To know on how to build the library from sources](https://github.com/CNES/aviso-lagrangian/wiki/Install)
 and
-[how to use the software](https://bitbucket.org/cnes_aviso/lagrangian/wiki/Usage)
+[how to use the software](https://github.com/CNES/aviso-lagrangian/wiki/Usage)
 
 Contents
 ========
-[For a complete description on Lagrangian analysis](https://bitbucket.org/cnes_aviso/lagrangian/wiki/Contents)
+[For a complete description on Lagrangian analysis](https://github.com/CNES/aviso-lagrangian/wiki/Contents)

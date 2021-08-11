@@ -34,7 +34,7 @@ Configure
 #########
 
 Grab the latest tar.gz release file from the `download page
-<https://bitbucket.org/cnes_aviso/lagrangian/downloads>`_. Once you have
+<https://github.com/CNES/aviso-lagrangian/releases>`_. Once you have
 satisfied the requirements detailed above, you can configure the build process
 with :
 

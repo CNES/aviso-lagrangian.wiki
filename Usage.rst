@@ -5,7 +5,7 @@ The **map_of_fle** script computes a map of FSLE or FTLE from a set of NetCDF
 grids containing velocity fields.
 
 To run this example you must download the test data
-`here <https://bitbucket.org/cnes_aviso/lagrangian/downloads/data.zip>`_ .
+`here <https://github.com/CNES/aviso-lagrangian/wiki/data.zip>`_ .
 
 Then you must create a configuration file as follows:
 
@@ -107,7 +107,7 @@ command:
 
 The script produce the fallowing figure, for the FSLE computed in forwards mode:
 
-.. image:: https://bitbucket.org/cnes_aviso/lagrangian/downloads/fsle.png
+.. image:: https://github.com/CNES/aviso-lagrangian/wiki/fsle.png
 
 For the FSLE computed in forwards mode:
 
@@ -118,4 +118,4 @@ For the FSLE computed in forwards mode:
 
 and the image created:
 
-.. image:: https://bitbucket.org/cnes_aviso/lagrangian/downloads/fsle_backwards.png
+.. image:: https://github.com/CNES/aviso-lagrangian/wiki/fsle_backwards.png
